@@ -1,0 +1,41 @@
+
+.navbarCustom {
+  background-color: #ffffff !important;
+  padding: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+ margin: 0.5rem;
+}
+
+.formContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.formControl {
+  border-radius: 20px;
+  border: 1px solid #ced4da;
+  padding: 0.375rem 1rem;
+  width: 250px;
+  transition: all 0.2s ease-in-out;
+}
+
+.formControl:focus {
+  border-color: #80bdff;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+  outline: none;
+}
+
+.buttonSubmit {
+  background-color: #007bff;
+  border: none;
+  border-radius: 20px;
+  padding: 0.375rem 1rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease-in-out;
+}
+
+.buttonSubmit:hover {
+  background-color: #0056b3;
+}
